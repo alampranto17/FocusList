@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding: 0;
+}
+
+body{
+    background-color: black;
+    color: white ;
+
+}
+
+main{
+    max-width: 1140px;
+    margin: 0px auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 39px;
+}
+
+main .input{
+    height: 45vh;
+    width: 125vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 14px
+}
+
+main h1{
+    font-weight: 600;
+    font-size: 6.7rem;
+}
+
+#minutes{
+    font-size: 30px;
+    padding: 7px;
+    width: 300px;
+}
+
+.lableMinute{
+    font-size: 30px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 600;
+}
+
+
+.submit{
+    width: 14%;
+    height: 14%;
+    background-color: green;
+    color: white;
+    border: none;
+}
+
+#clearBtn{
+    background-color: red;
+}
+
+.time  {
+     font-size: 15vw;
+     max-font-size: 178px;
+     margin: 10%;
+     border: 1px solid red;
+     display: flex;
+     padding: 40px;
+     border-radius: 5px;
+     -webkit-border-radius: 5px;
+     -moz-border-radius: 5px;
+     -ms-border-radius: 5px;
+     -o-border-radius: 5px;
+     background-color: rgba(225, 255, 255, 0.1);
+}
+
+
+.dark{
+    color: rgb(240, 234, 234);
+      background-color: #000000;
+}
+
+.light{
+    color: rgb(0, 0, 0);
+    background-color: #ffffff;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer</title>
+    <link rel="stylesheet" href="/css/Timer.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body class="dark">
+     <header class="Header">
+        <nav class="mainNav">
+            <div class="navPartOne">
+                <div class="navImgContainer">
+                    <img src="/Assist/todo-icon.png" alt="to-do-list-nav-icon">
+                </div>
+                <p>To-do List</p>
+            </div>
+            <div class="navPartTwo">
+               <ul>
+                <li><a href="/html/clock.html">Clock</a></li>
+                <li><a href="html/timer.html">Timer</a></li>
+                <li><a href="/index.html">To-do List</a></li>
+                <li><button type="button" class="mode"> <i class="fa-solid fa-sun" id="icon"></i></button></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="Title">
+            <h1 class="Heading">Countdown</h1>
+        </section>
+        <div class="input">
+            <label for="minute" class="lableMinute">Minutes</label>
+            <input type="number" min="0" name="minutes" id="minutes" placeholder="Enter Your Minutes">
+            <button type="submit" class="submit" id="submitBtn">Set</button>
+            <button type="button" class="submit" id="clearBtn">Clear</button>
+            
+
+
+        </div>
+
+
+         <div class="time">
+                <p class="minutes">00</p>
+                <p>:</p>
+                <p class="seconds">00</p>
+            </div>
+    </main>
+    <footer>
+
+    </footer>
+    <script src="/JavaScript/TimerScript.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.dark{
+    color: rgb(240, 234, 234);
+      background-color: #000000;
+}
+
+.light{
+    color: rgb(0, 0, 0);
+    background-color: #ffffff;
+}
+
+
+
+.clock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    width: 90vw;       
+    max-width: 900px;  
+    box-sizing: border-box; 
+}
+
+.time {
+    display: flex;
+    justify-content: space-between; 
+    width: 100%;
+  
+}
+
+.time p {
+    font-size: 15vw;  
+    max-font-size: 178px;
+    margin: 0;
+}
+
+.date {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
